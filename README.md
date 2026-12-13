@@ -1,6 +1,6 @@
 # zia-stoneworks
 Production website for Zia-Stoneworks. 
-Company Name: Zia Stone Works
+Company Name: Zia Stoneworks
 Company Phone Number: (505) 453-8886
 Company Statement:
 "We proudly serve Albuquerque and surrounding areas, providing quality granite and roofing services backed by over 20 years of experience. Our team is committed to delivering dependable workmanship, attention to detail, and excellent customer service on every project. Whether you’re looking for beautiful granite work or reliable roofing services, you can count on our experience and dedication to get the job done right."
