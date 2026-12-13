@@ -80,7 +80,16 @@
   .feature__text p { max-width: 62ch; }
   .feature__text p + p { margin-top: var(--s-3); }
   @media (min-width: 1024px) { .feature { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: center; column-gap: var(--s-7); } }
-  @media (max-width: 767px) { .feature__photos { grid-template-columns: 1fr; } }
+  /* a 4:3 and a 3:2 photo side by side at equal height: widths 8:9. --full gives the pair the whole content width, text below */
+  .feature__photos--pair { grid-template-columns: 8fr 9fr; }
+  @media (min-width: 1024px) {
+    .feature--full { grid-template-columns: minmax(0, 1fr); row-gap: var(--s-6); }
+    /* the heading runs across the top; the text flows into two columns that the browser balances by line count */
+    .feature--full .feature__text { column-count: 2; column-gap: var(--s-4); column-fill: balance; }
+    .feature--full .feature__text h3 { column-span: all; }
+    .feature--full .feature__text p { max-width: none; orphans: 2; widows: 2; }
+  }
+  @media (max-width: 767px) { .feature__photos, .feature__photos--pair { grid-template-columns: 1fr; } }
   .split-photo { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(560px, var(--ly-fit)); }
   .split-photo > img { display: block; width: 100%; height: 100%; object-fit: cover; }
   @media (max-width: 1023px) { .split-photo { height: auto; aspect-ratio: 16 / 9; margin-top: var(--s-7); } }
@@ -260,6 +269,18 @@
           <h3>A waterfall island with a finished look</h3>
           <p>This Zia StoneWorks kitchen features a spacious white island with soft veining and a waterfall edge at both ends. The slab runs down to the floor, giving the island a finished look from the sides, showing more of the stone’s pattern, and shielding the cabinet ends from everyday scuffs. Its pale tones sit well against the warm wood cabinets.</p>
           <p>The sink sits below the countertop, leaving a smooth edge that makes it easy to wipe crumbs into the basin. Zia StoneWorks can help you choose a slab and fit it around the way you cook and gather.</p>
+        </div>
+      </div>
+      <div class="feature feature--full">
+        <div class="feature__photos feature__photos--pair">
+          <figure class="feature__photo"><img src="img/vanity-single-1448.jpg" srcset="img/vanity-single-1000.jpg 1000w, img/vanity-single-1448.jpg 1448w" sizes="(max-width: 767px) 100vw, 600px" width="1448" height="1086" alt="A single bathroom vanity seen from above, with a green and cream polished stone top, a raised back and side edge, and an undermount sink set to the right of center" loading="lazy" decoding="async" data-source="client" data-subject="single vanity"></figure>
+          <figure class="feature__photo"><img src="img/vanity-double-1536.jpg" srcset="img/vanity-double-1000.jpg 1000w, img/vanity-double-1536.jpg 1536w" sizes="(max-width: 767px) 100vw, 680px" width="1536" height="1024" alt="A double vanity in green and cream stone with two undermount sinks on either side of a tall center cabinet, under two backlit mirrors" loading="lazy" decoding="async" data-source="client" data-subject="double vanity"></figure>
+        </div>
+        <div class="feature__text">
+          <h3>Green and cream vanity countertops</h3>
+          <p>This Zia Stoneworks project features a single vanity and a double vanity with polished countertops in rich green and warm cream. The greens bring to mind layers of leaves in a shaded woodland, and the cream tones make the stone’s pattern stand out.</p>
+          <p>The single vanity’s off-center sink leaves a wider stretch of counter for everyday essentials and shows off more of the stone. The double vanity countertop fits around a center cabinet, giving each sink its own space. The sinks sit below the counter so water can be wiped straight into the basin, and matching stone along the back and sides helps protect the walls from splashes.</p>
+          <p>Zia StoneWorks can help you bring that same natural beauty into your bathroom, from choosing a slab you love to fitting the countertop around the way you use the space.</p>
         </div>
       </div>
     </div>
