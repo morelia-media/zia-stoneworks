@@ -83,6 +83,8 @@
   /* a 4:3 and a 3:2 photo side by side at equal height: widths 8:9. --full gives the pair the whole content width, text below */
   .feature__photos--pair { grid-template-columns: 8fr 9fr; }
   .feature__photos--single { grid-template-columns: minmax(0, 1fr); }
+  /* one wide photo: capped to the screen height so it never runs taller than the window; the island's front stays in frame */
+  .feature__photos--single .feature__photo > img { max-height: min(82vh, 860px); object-fit: cover; object-position: 50% 40%; }
   @media (min-width: 1024px) {
     .feature--full { grid-template-columns: minmax(0, 1fr); row-gap: var(--s-6); }
     /* the heading runs across the top; the text flows into two columns that the browser balances by line count */
@@ -286,7 +288,7 @@
       </div>
       <div class="feature feature--full">
         <div class="feature__photos feature__photos--single">
-          <figure class="feature__photo"><img src="img/kitchen-taupe-1672.jpg" srcset="img/kitchen-taupe-1000.jpg 1000w, img/kitchen-taupe-1672.jpg 1672w" sizes="(max-width: 1279px) 100vw, 1280px" width="1672" height="941" alt="A kitchen with a large island and wall counters in polished taupe and cream stone, the same stone running up the walls as a full-height backsplash around a white farmhouse sink under a window" loading="lazy" decoding="async" data-source="client" data-subject="kitchen island and backsplash"></figure>
+          <figure class="feature__photo"><img src="img/kitchen-taupe-1820.jpg" srcset="img/kitchen-taupe-1000.jpg 1000w, img/kitchen-taupe-1820.jpg 1820w" sizes="(max-width: 1279px) 100vw, 1280px" width="1820" height="1290" alt="A kitchen with a large island and wall counters in polished taupe and cream stone, the same stone running up the walls as a full-height backsplash around a white farmhouse sink under a window" loading="lazy" decoding="async" data-source="client" data-subject="kitchen island and backsplash"></figure>
         </div>
         <div class="feature__text">
           <h3>A taupe and cream kitchen with a full-height backsplash</h3>
