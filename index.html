@@ -82,6 +82,7 @@
   @media (min-width: 1024px) { .feature { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: center; column-gap: var(--s-7); } }
   /* a 4:3 and a 3:2 photo side by side at equal height: widths 8:9. --full gives the pair the whole content width, text below */
   .feature__photos--pair { grid-template-columns: 8fr 9fr; }
+  .feature__photos--single { grid-template-columns: minmax(0, 1fr); }
   @media (min-width: 1024px) {
     .feature--full { grid-template-columns: minmax(0, 1fr); row-gap: var(--s-6); }
     /* the heading runs across the top; the text flows into two columns that the browser balances by line count */
@@ -281,6 +282,17 @@
           <p>This Zia Stoneworks project features a single vanity and a double vanity with polished countertops in rich green and warm cream. The greens bring to mind layers of leaves in a shaded woodland, and the cream tones make the stone’s pattern stand out.</p>
           <p>The single vanity’s off-center sink leaves a wider stretch of counter for everyday essentials and shows off more of the stone. The double vanity countertop fits around a center cabinet, giving each sink its own space. The sinks sit below the counter so water can be wiped straight into the basin, and matching stone along the back and sides helps protect the walls from splashes.</p>
           <p>Zia Stoneworks can help you bring that same natural beauty into your bathroom, from choosing a slab you love to fitting the countertop around the way you use the space.</p>
+        </div>
+      </div>
+      <div class="feature feature--full">
+        <div class="feature__photos feature__photos--single">
+          <figure class="feature__photo"><img src="img/kitchen-taupe-1672.jpg" srcset="img/kitchen-taupe-1000.jpg 1000w, img/kitchen-taupe-1672.jpg 1672w" sizes="(max-width: 1279px) 100vw, 1280px" width="1672" height="941" alt="A kitchen with a large island and wall counters in polished taupe and cream stone, the same stone running up the walls as a full-height backsplash around a white farmhouse sink under a window" loading="lazy" decoding="async" data-source="client" data-subject="kitchen island and backsplash"></figure>
+        </div>
+        <div class="feature__text">
+          <h3>A taupe and cream kitchen with a full-height backsplash</h3>
+          <p>This Zia Stoneworks kitchen centers on a spacious island in soft shades of taupe, cream and warm gray. Delicate veins run across the polished stone and catch the natural light.</p>
+          <p>The generous island has room for preparing meals, gathering with family and entertaining guests, and its gently rounded corners soften the look and make it easier to move around. Matching countertops wrap around the kitchen and frame the farmhouse sink.</p>
+          <p>The same stone runs up the walls as a full-height backsplash, protecting them from everyday splashes and leaving fewer grout lines to clean. Zia Stoneworks can help you choose a stone you love and fit it around the way you use your kitchen.</p>
         </div>
       </div>
     </div>
