@@ -8,7 +8,7 @@ html body .btn.btn--primary {
   letter-spacing: .02em;
   color: #e9be3a; /* fallback if gradient text is not supported */
   background:
-    linear-gradient(180deg, #fffbe3 0%, #fbdc55 20%, #b8800f 44%, #fff2a8 55%, #f5c62f 72%, #7d5004 100%),
+    linear-gradient(180deg, #fff6c2 0%, #f9dd6b 50%, #efc94f 100%),
     #024d24;
   -webkit-background-clip: text, border-box;
   background-clip: text, border-box;
