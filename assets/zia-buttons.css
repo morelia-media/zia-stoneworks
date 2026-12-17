@@ -8,13 +8,13 @@ html body .btn.btn--primary {
   letter-spacing: .02em;
   color: #e9be3a; /* fallback if gradient text is not supported */
   background:
-    linear-gradient(180deg, #fff4b8 0%, #f6d453 24%, #d9a21b 46%, #f9e27a 62%, #c8921a 82%, #a87408 100%),
-    linear-gradient(180deg, #0f6234 0%, #05431f 100%);
+    linear-gradient(180deg, #fff6c2 0%, #f9dd6b 50%, #efc94f 100%),
+    #024d24;
   -webkit-background-clip: text, border-box;
   background-clip: text, border-box;
   -webkit-text-fill-color: transparent;
   border: 2px solid #e5b32a;
-  box-shadow: inset 0 1px 0 rgba(255, 244, 184, .35), 0 2px 6px rgba(0, 0, 0, .3);
+  box-shadow: none;
   text-shadow: none;
 }
 html body .btn.btn--primary:hover {
@@ -27,18 +27,18 @@ html body .btn-row .btn.btn--secondary {
   font-weight: 700;
   font-size: 19px;
   letter-spacing: .02em;
-  color: #05431f;
-  -webkit-text-fill-color: #05431f;
+  color: #024d24;
+  -webkit-text-fill-color: #024d24;
   background: transparent;
-  border: 2px solid #05431f;
+  border: 2px solid #024d24;
   box-shadow: none;
   text-shadow: none;
   text-decoration: none;
 }
 html body .btn-row .btn.btn--secondary:hover {
   background: rgba(5, 67, 31, .1);
-  color: #05431f;
-  border-color: #05431f;
+  color: #024d24;
+  border-color: #024d24;
 }
 /* compact in the header bar */
 html body .nav__actions .btn.btn--primary { font-size: 20px; }
