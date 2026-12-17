@@ -85,6 +85,7 @@
   .feature__photos--single { grid-template-columns: minmax(0, 1fr); }
   @media (min-width: 1024px) {
     .feature--full { grid-template-columns: minmax(0, 1fr); row-gap: var(--s-6); }
+    .feature--full .feature__text p { max-width: none; }
   }
   @media (max-width: 767px) { .feature__photos, .feature__photos--pair { grid-template-columns: 1fr; } }
   .split-photo { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(560px, var(--ly-fit)); }
