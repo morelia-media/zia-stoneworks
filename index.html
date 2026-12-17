@@ -169,6 +169,7 @@
   .follow-band h2 { font-size: clamp(28px, 2.6vw, 40px); line-height: 1.15; margin: 0; }
   .follow-band p { margin: var(--s-3) 0 0; max-width: 52ch; }
   .follow-band__action { display: flex; justify-content: flex-end; }
+  .tel-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; font-weight: 500; white-space: nowrap; }
   /* shiny gold lettering and a gold button, to match the logo on its green ground */
   #follow .follow-band__email a { display: inline-block; font-family: var(--font-display, 'Newsreader', Georgia, serif); font-weight: 700; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.2; letter-spacing: .01em; color: #e9be3a; background: linear-gradient(180deg, #fff6c2 0%, #f9dd6b 50%, #efc94f 100%) 0 0 / 100% 100% no-repeat; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; text-decoration: none; border-bottom: 0; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .45)); }
   #follow .follow-band__email a:hover { filter: brightness(1.12) drop-shadow(0 1px 1px rgba(0, 0, 0, .45)); }
@@ -220,7 +221,7 @@
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
         <h1 id="hero-h">Granite and tile in Albuquerque</h1>
-        <p class="hero__lead">Stone countertops, tile installs and repairs, and roofing for homes and businesses across Albuquerque and nearby towns. Over 20 years in the trade. Free estimates: call (505) 453-8886.</p>
+        <p class="hero__lead">Stone countertops, tile installs and repairs, and roofing for homes and businesses across Albuquerque and nearby towns. Over 20 years in the trade. Free estimates: call <a class="tel-link" href="tel:+15054538886" data-track="call" data-track-where="hero-text">(505)&nbsp;453-8886</a>.</p>
         <div class="btn-row">
           <a class="btn btn--primary" href="tel:+15054538886" data-track="call" data-track-where="hero">Call for an estimate</a>
           <a class="btn btn--secondary" href="#projects" data-track="cta" data-track-where="hero">See our projects</a>
@@ -370,7 +371,7 @@
     <div class="closing__cta close--type">
       <div class="section-head">
         <h2 id="close-h">Get an estimate for your project</h2>
-        <p>Call (505) 453-8886 for a free estimate. Countertops, tile and roofing across Albuquerque and surrounding areas.</p>
+        <p>Call <a class="tel-link" href="tel:+15054538886" data-track="call" data-track-where="close-text">(505)&nbsp;453-8886</a> for a free estimate. Countertops, tile and roofing across Albuquerque and surrounding areas.</p>
       </div>
       <a class="btn btn--primary" href="tel:+15054538886" data-track="call" data-track-where="close">Call for an estimate<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
     </div>
