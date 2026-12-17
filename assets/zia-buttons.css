@@ -1,24 +1,21 @@
-/* Zia Stoneworks buttons, like the logo: shiny gold lettering on deep green.
+/* Zia Stoneworks buttons, like the logo: light gold lettering on deep green with a gold edge.
    Loaded after the design library so it wins over the library's plain buttons.
-   The gold lettering is a gold gradient clipped to the text, the green is a second background layer. */
+ */
 html body .btn.btn--primary {
   font-family: 'Newsreader', Georgia, serif;
   font-weight: 700;
   font-size: 23px;
   letter-spacing: .02em;
-  color: #e9be3a; /* fallback if gradient text is not supported */
-  background:
-    linear-gradient(180deg, #fffbe3 0%, #fbdc55 20%, #b8800f 44%, #fff2a8 55%, #f5c62f 72%, #7d5004 100%),
-    #024d24;
-  -webkit-background-clip: text, border-box;
-  background-clip: text, border-box;
-  -webkit-text-fill-color: transparent;
-  border: 2px solid transparent;
+  color: #f3d77a;
+  -webkit-text-fill-color: #f3d77a;
+  background: #024d24;
+  border: 2px solid #e5b32a;
   box-shadow: none;
   text-shadow: none;
 }
 html body .btn.btn--primary:hover {
   filter: brightness(1.18);
+  border-color: #f9e27a;
 }
 /* the second button in a row: the same gold on a lighter, quieter face, so the first stays the main action */
 html body .btn-row .btn.btn--secondary {
@@ -41,4 +38,4 @@ html body .btn-row .btn.btn--secondary:hover {
 }
 /* compact in the header bar */
 html body .nav__actions .btn.btn--primary { font-size: 20px; }
-html body .btn.btn--primary .m-arrow { color: #f6d453; stroke: #f6d453; }
+html body .btn.btn--primary .m-arrow { color: #f3d77a; stroke: #f3d77a; }
