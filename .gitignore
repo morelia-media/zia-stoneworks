@@ -3,3 +3,5 @@ shots/
 .idea/
 .playwright-mcp/
 .DS_Store
+original/
+review/
