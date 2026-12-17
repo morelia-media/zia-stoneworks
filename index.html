@@ -85,10 +85,6 @@
   .feature__photos--single { grid-template-columns: minmax(0, 1fr); }
   @media (min-width: 1024px) {
     .feature--full { grid-template-columns: minmax(0, 1fr); row-gap: var(--s-6); }
-    /* the heading runs across the top; the text flows into two columns that the browser balances by line count */
-    .feature--full .feature__text { column-count: 2; column-gap: var(--s-4); column-fill: balance; }
-    .feature--full .feature__text h3 { column-span: all; }
-    .feature--full .feature__text p { max-width: none; orphans: 2; widows: 2; }
   }
   @media (max-width: 767px) { .feature__photos, .feature__photos--pair { grid-template-columns: 1fr; } }
   .split-photo { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(560px, var(--ly-fit)); }
