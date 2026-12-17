@@ -13,13 +13,12 @@ html body .btn.btn--primary {
   -webkit-background-clip: text, border-box;
   background-clip: text, border-box;
   -webkit-text-fill-color: transparent;
-  border: 2px solid #e5b32a;
-  box-shadow: inset 0 1px 0 rgba(255, 244, 184, .35), 0 2px 6px rgba(0, 0, 0, .3);
+  border: 2px solid transparent;
+  box-shadow: none;
   text-shadow: none;
 }
 html body .btn.btn--primary:hover {
   filter: brightness(1.18);
-  border-color: #f9e27a;
 }
 /* the second button in a row: the same gold on a lighter, quieter face, so the first stays the main action */
 html body .btn-row .btn.btn--secondary {
