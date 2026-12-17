@@ -69,7 +69,15 @@
   /* picture-develops: the section's one photograph on the split's right column */
   .develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(560px, var(--ly-fit)); }
   .develop > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
-  .develop-text { margin-top: var(--s-5); }
+  .develop-text { margin-top: var(--s-4); text-align: center; }
+  .develop-text h3 { margin-bottom: var(--s-2); }
+  .develop-text p { margin-inline: auto; }
+  /* desktop: the photo and its text together match the height of the services list on the left */
+  @media (min-width: 1024px) {
+    .develop-col { display: flex; flex-direction: column; align-self: stretch; min-height: 0; }
+    .develop-col .develop { height: auto; flex: 1 1 0; min-height: 200px; position: relative; }
+    .develop-col .develop > img { position: absolute; inset: 0; }
+  }
   @media (max-width: 1023px) { .develop { height: auto; aspect-ratio: 16 / 10; margin-top: var(--s-7); } }
   @media (max-width: 639px) { #projects .develop { aspect-ratio: 4 / 5; margin-top: 0; } }
   /* project feature: two photos of one job (3:4 and 4:3, so equal heights need a 9:16 width split) with its description */
@@ -258,7 +266,7 @@
           </ul>
         </div>
       </div>
-      <div class="span-6 start-7">
+      <div class="span-6 start-7 develop-col">
         <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="img/dark-wood-vanity-1340.jpg" srcset="img/dark-wood-vanity-1000.jpg 1000w, img/dark-wood-vanity-1340.jpg 1340w" sizes="(max-width: 1023px) 100vw, 640px" width="1340" height="1172" alt="A double vanity with a cream stone top and gold veining over dark wood cabinets, with a matching stone shower curb and large-format tile floor" loading="lazy" data-source="client" data-subject="countertop installation"></figure>
         <div class="feature__text develop-text">
           <h3>A double vanity in cream stone with gold veining</h3>
