@@ -1,37 +1,45 @@
-/* Zia Stoneworks buttons: shiny gold like the logo, with dark green lettering.
-   Loaded after the design library so it wins over the library's plain buttons. */
-html body .btn.btn--primary,
-html body .btn.btn--secondary {
+/* Zia Stoneworks buttons, like the logo: shiny gold lettering on deep green.
+   Loaded after the design library so it wins over the library's plain buttons.
+   The gold lettering is a gold gradient clipped to the text, the green is a second background layer. */
+html body .btn.btn--primary {
   font-family: 'Newsreader', Georgia, serif;
   font-weight: 700;
   font-size: 19px;
   letter-spacing: .02em;
-  color: #0a3d1f;
-  background: linear-gradient(180deg, #fff1a8 0%, #f5cf4a 26%, #d9a21b 50%, #f7dc6f 68%, #bf8a16 100%);
-  border: 1px solid #f9e27a;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .7), inset 0 -2px 0 rgba(120, 80, 0, .35), 0 2px 6px rgba(0, 0, 0, .25);
-  text-shadow: 0 1px 0 rgba(255, 244, 184, .7);
-}
-html body .btn.btn--primary:hover,
-html body .btn.btn--secondary:hover {
-  background: linear-gradient(180deg, #fff1a8 0%, #f5cf4a 26%, #d9a21b 50%, #f7dc6f 68%, #bf8a16 100%);
-  color: #0a3d1f;
-  border-color: #fff1a8;
-  filter: brightness(1.08);
-}
-/* the second button in a row: deep green with a gold edge and gold lettering, so the first stays the main action */
-html body .btn-row .btn.btn--secondary {
-  color: #f6d453;
-  background: linear-gradient(180deg, #0d5a2e 0%, #05431f 100%);
+  color: #e9be3a; /* fallback if gradient text is not supported */
+  background:
+    linear-gradient(180deg, #fff4b8 0%, #f6d453 24%, #d9a21b 46%, #f9e27a 62%, #c8921a 82%, #a87408 100%),
+    linear-gradient(180deg, #0f6234 0%, #05431f 100%);
+  -webkit-background-clip: text, border-box;
+  background-clip: text, border-box;
+  -webkit-text-fill-color: transparent;
   border: 2px solid #e5b32a;
+  box-shadow: inset 0 1px 0 rgba(255, 244, 184, .35), 0 2px 6px rgba(0, 0, 0, .3);
+  text-shadow: none;
+}
+html body .btn.btn--primary:hover {
+  filter: brightness(1.18);
+  border-color: #f9e27a;
+}
+/* the second button in a row: the same gold on a lighter, quieter face, so the first stays the main action */
+html body .btn-row .btn.btn--secondary {
+  font-family: 'Newsreader', Georgia, serif;
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: .02em;
+  color: #05431f;
+  -webkit-text-fill-color: #05431f;
+  background: transparent;
+  border: 2px solid #05431f;
+  box-shadow: none;
+  text-shadow: none;
   text-decoration: none;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, .3);
-  text-shadow: 0 1px 1px rgba(0, 0, 0, .5);
 }
 html body .btn-row .btn.btn--secondary:hover {
-  background: linear-gradient(180deg, #0d5a2e 0%, #05431f 100%);
-  color: #fff1a8;
-  border-color: #f9e27a;
+  background: rgba(5, 67, 31, .1);
+  color: #05431f;
+  border-color: #05431f;
 }
 /* compact in the header bar */
 html body .nav__actions .btn.btn--primary { font-size: 17px; }
+html body .btn.btn--primary .m-arrow { color: #f6d453; stroke: #f6d453; }
